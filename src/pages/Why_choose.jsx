@@ -42,6 +42,7 @@ const Why_choose = () => {
                             </Card.Body>
                         </Card>
                     </div>
+                    
                     <div class="div2"> 
                         <Card style={{ width: '18rem' }}>
                             <Card.Img id='card_img' variant="top" src={bag} />
