@@ -7,7 +7,7 @@ import { CiMail } from "react-icons/ci";
 import { RiShareForwardFill } from "react-icons/ri";
 import '../assets/style/footer.css'
 
-hii i am dhinesh
+
 
 const Footer = () => {
   return (
