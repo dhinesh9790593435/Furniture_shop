@@ -26,7 +26,7 @@ const Header = () => {
 
                   <div className='col-lg-6 links'>
                     <ul>
-                      <li><Link to='/'>Home</Link></li>
+                      <li><Link to='/home'>Home</Link></li>
                       <li><Link to='/shop'>Shop</Link></li>
                       <li><Link to='/about'>About</Link></li>
                       <li><Link to='/services'>Services</Link></li>
@@ -34,6 +34,7 @@ const Header = () => {
                       <li><Link to='/contact'>Contact</Link></li>
                       <span><CgProfile/></span>
                       <span><FiShoppingCart/></span>
+                     
                     </ul>
                   </div>
                </div>

@@ -26,6 +26,23 @@
 }
 
 .links ul span{
+    width: 50px;
+    color: white;
+    font-size: 20px;
+  
+}
+
+.shoping-card{
+    width: 30px;
+    height: 30px;
+    background-color: red;
+    border-radius: 50%;
+    position: relative;
+    bottom: 37px;
+    left: 13px;
+}
+
+.links ul span{
     color: white;
     
 }

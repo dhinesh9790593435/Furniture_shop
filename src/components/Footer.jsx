@@ -8,7 +8,6 @@ import { RiShareForwardFill } from "react-icons/ri";
 import '../assets/style/footer.css'
 
 
-
 const Footer = () => {
   return (
     <div>

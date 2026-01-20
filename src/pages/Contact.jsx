@@ -1,8 +1,76 @@
-// import { ChevronDownIcon } from '@heroicons/react/16/solid'
+import Row from 'react-bootstrap/Row';
+import {Link} from 'react-router-dom'
+import { CgProfile } from "react-icons/cg";
+import { FiShoppingCart } from "react-icons/fi";
+import shoba from '../assets/images/shoba.png'
+import dot from '../assets/images/dots-light.svg'
+import Container from 'react-bootstrap/esm/Container'
+import Footer from '../components/Footer';
+
+
 
  function Contact() {
   return (
-    <div className="isolate bg-gray-900 px-6 py-24 sm:py-32 lg:px-8">
+<div>
+  
+<div className="header">
+        <Container>
+         <Row>
+
+               <div className='home_content_header' style={{background:' #3b5d50'}}>
+                  <div className='col-lg-6 logo'>
+                    <h3>Furni <span>.</span></h3>
+                  </div>
+
+                  <div className='col-lg-6 links'>
+                    <ul>
+                      <li><Link to='/home'>Home</Link></li>
+                      <li><Link to='/shop'>Shop</Link></li>
+                      <li><Link to='/about'>About</Link></li>
+                      <li><Link to='/services'>Services</Link></li>
+                      <li><Link to='/blog'>Blog</Link></li>
+                      <li><Link to='/contact'>Contact</Link></li>
+                      <span><CgProfile/></span>
+                      <span><FiShoppingCart/></span>
+                    </ul>
+                  </div>
+               </div>
+
+
+               
+                 <div className='home_main'>
+                      <div className='home_content'>
+                      <h3>Contact</h3>
+                      
+                      <p className='mt-5'>Donec vitae odio quis nisl dapibus malesuada. Nullam ac aliquet 
+                        <br></br>velit. Aliquam  vulputate velit imperdiet dolor tempor tristique.</p>
+                      <div className='mt-4'>
+                        <button className='home_content_div_button1'>Shop Now</button>
+                        <button className='home_content_div_button2'>Explore</button>
+                      </div>
+                    </div>
+
+                    <div className='home_content_image'>
+                      <img src={shoba} alt="" />
+                      <img src={dot} alt="" />
+                    </div>
+                 </div>
+               
+            </Row>
+      </Container>
+</div>
+
+
+
+
+{/* forms */}
+
+
+
+
+
+
+    {/* <div  className="isolate bg-gray-900 px-6 py-24 sm:py-32 lg:px-8">
       <div
         aria-hidden="true"
         className="absolute inset-x-0 -top-40 -z-10 transform-gpu overflow-hidden blur-3xl sm:-top-80"
@@ -95,10 +163,7 @@
                     <option>CA</option>
                     <option>EU</option>
                   </select>
-                  {/* <ChevronDownIcon
-                    aria-hidden="true"
-                    className="pointer-events-none col-start-1 row-start-1 mr-2 size-5 self-center justify-self-end text-gray-400 sm:size-4"
-                  /> */}
+                 
                 </div>
                 <input
                   id="phone-number"
@@ -133,7 +198,7 @@
                   name="agree-to-policies"
                   type="checkbox"
                   aria-label="Agree to policies"
-                  className="absolute inset-0 appearance-none focus:outline-hidden"
+                  className="absolute inset-0 size-full appearance-none focus:outline-hidden"
                 />
               </div>
             </div>
@@ -155,7 +220,15 @@
           </button>
         </div>
       </form>
-    </div>
+    </div> */}
+
+
+    {/* footer */}
+ 
+
+<Footer/>
+
+</div>
   )
 }
 

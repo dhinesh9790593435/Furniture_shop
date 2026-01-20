@@ -11,10 +11,7 @@ import '../assets/style/Home.css'
 import 'bootstrap/dist/css/bootstrap.min.css';
 import Container from 'react-bootstrap/Container';
 import Card from 'react-bootstrap/Card';
-import bag from '../assets/images/bag.svg'
 import truck from '../assets/images/truck.svg'
-import support from '../assets/images/support.svg'
-import returns from '../assets/images/return.svg'
 import Cards from '../pages/Card'
 import Testimonial from './Testimonial'
 import Footer from '../components/Footer';
@@ -36,7 +33,7 @@ const Services = () => {
 
                   <div className='col-lg-6 links'>
                     <ul>
-                      <li><Link to='/'>Home</Link></li>
+                      <li><Link to='/home'>Home</Link></li>
                       <li><Link to='/shop'>Shop</Link></li>
                       <li><Link to='/about'>About</Link></li>
                       <li><Link to='/services'>Services</Link></li>
@@ -165,7 +162,7 @@ const Services = () => {
                             <Card.Body>
                                 <Card.Title>Fast & Free Shipping</Card.Title>
                                 <Card.Text>
-                                Donec vitae odio quis nisl dapibus malesuada. Nullam ac aliquet velit. Aliquam vulputate
+                                Donec vitae odio quis nisl dapibus malesuada. Nullam ac aliquet velit. Aliquam vulputate.
                                 </Card.Text>
                               
                             </Card.Body>
