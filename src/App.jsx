@@ -9,6 +9,9 @@ import Blog from './components/Blog'
 import ProductOrder from './pages/ProductOrder'
 import  SignupFormDemo  from './pages/RegisterLogin'
 import Signin from './pages/Signin'
+import ProcessCheckOut from './pages/ProcessCheckOut'
+import Checkout from './pages/Checkout'
+
 
 function App() {
 
@@ -29,6 +32,8 @@ function App() {
         <Route path="/blog" element={<Blog />} />
         <Route path="/contact" element={<Contact />} /> 
         <Route path='/productorder' element= {<ProductOrder/>}></Route>
+        <Route path="/processcheck" element={<ProcessCheckOut/>} /> 
+        <Route path="/checkout" element={<Checkout/>} /> 
     </Routes>
        
     </>

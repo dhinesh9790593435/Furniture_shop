@@ -93,7 +93,7 @@ export function SignupFormDemo() {
         
         <LabelInputContainer className="mb-4">
           <Label id="inputBox" htmlFor="email">First Name </Label>
-          <Input id="firstname" value={form.firstname} onChange={handleChange} placeholder="Dhinesh" type="text" />
+          <Input id="firstname" value={form.firstname} onChange={handleChange} placeholder="Name" type="text" />
           {errors.firstname && (
             <p className="text-xs text-red-500">{errors.firstname}</p>
           )}

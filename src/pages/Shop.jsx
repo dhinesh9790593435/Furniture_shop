@@ -10,11 +10,22 @@ import { CardBody, CardContainer, CardItem } from "../components/3d-card";
 import Footer from '../components/Footer';
 import React, { useState, useEffect } from 'react';
 import axios from 'axios';
+import {useDispatch} from 'react-redux'
+import { addToCart } from '../redux_shopping/Shopping';
+import { useSelector } from "react-redux";
+
 
 
 
 const ProductCard = ({ item }) => {
+
+
+const dispatch = useDispatch()
+
+
+
   return (
+
     <CardContainer className="inter-var cards" style = {{width:'500px'}}>
       <CardBody className="bg-gray-50 relative group/card w-auto sm:w-[30rem] rounded-xl p-6">
 
@@ -30,10 +41,12 @@ const ProductCard = ({ item }) => {
         <div className="flex justify-between items-center mt-10">
           <CardItem>
             {item.name} <br />
-            <span>{item.price}</span>
+            <span>${item.price}</span>
           </CardItem>
 
+
           <CardItem
+          onClick={() => dispatch(addToCart(item))}
           style={{postion:'relative',left : '20px'}}
             translateZ={20}
             as="button"
@@ -51,6 +64,7 @@ const ProductCard = ({ item }) => {
 const Shop = () => {
 
   const [data, setData] = useState([]);
+  const cartItems = useSelector((state) => state.cart.items);
 
   useEffect(() => {
     const fetchData = async () => {
@@ -82,7 +96,16 @@ const Shop = () => {
                   <li><Link to='/blog'>Blog</Link></li>
                   <li><Link to='/contact'>Contact</Link></li>
                   <span><CgProfile /></span>
-                  <span><FiShoppingCart /> <span className='shoping-card' >0</span></span>
+
+                 <span>
+  <Link to="/processcheck" style={{ position: "relative",color:'white' }}>
+    <FiShoppingCart />
+
+    <span className="shoping-card">
+      {cartItems.length}
+    </span>
+  </Link>
+</span>
                  
                 </ul>
               </div>

@@ -1,0 +1,68 @@
+.text-black{
+    color: black !important;
+}
+
+.billing_section{
+    background-color: #eff2f1;
+    padding-bottom: 100px;
+}
+
+.bill_form{
+    width: 100%;
+    background-color: white;
+    padding: 35px;
+}
+
+.bill_form label{
+    margin-top: 10px;
+}
+
+.bill_form input{
+    display: block;
+    width: 100%;
+    padding: .375rem .75rem;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #212529;
+    background-color: #fff;
+    background-clip: padding-box;
+    border: 1px solid #ced4da;
+    height: 50px;
+    border-radius: 10px;
+    font-family: "Inter", sans-serif;
+    margin-top: 10px;
+}
+
+.bill_form input:focus{
+outline: none;
+    -webkit-box-shadow: none;
+    box-shadow: none;
+    border-color: #3b5d50;
+    -webkit-box-shadow: 0 1px 4px 0 rgba(0, 0, 0, 0.2);
+    box-shadow: 0 1px 4px 0 rgba(0, 0, 0, 0.2);
+}
+
+
+.first_last{
+    display: flex;
+    justify-content: space-between;
+}
+
+.checkout_total{
+    font-weight: bold;
+}
+
+.checkout_total p:nth-child(1){
+    position: relative;
+    top: 15px;
+}
+
+.place_order{
+    font-weight: 600;
+        padding: 12px 30px;
+        border-radius: 30px;
+        color: #ffffff;
+        background: #2f2f2f;
+        border-color: #2f2f2f;
+}

@@ -32,15 +32,22 @@
   
 }
 
-.shoping-card{
-    width: 30px;
-    height: 30px;
-    background-color: red;
-    border-radius: 50%;
-    position: relative;
-    bottom: 37px;
-    left: 13px;
+.shoping-card {
+    width: 15px !important;
+   position: absolute;
+  bottom: 8px;
+  right: 9px;
+  background: red;
+  color: white;
+  border-radius: 50%;
+  padding: 3px 3px;
+  font-size: 5px;
 }
+
+.card_inside_btn{
+    background-color: green !important;
+}
+
 
 .links ul span{
     color: white;
